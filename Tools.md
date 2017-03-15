@@ -17,6 +17,8 @@ Magical and Pretty
 
 These tools are a slightly better version of the Obsidian Tools. But with a twist! When crafted they come pre-enchanted with some very handy enchants!
 
+(In betabuild_2 holding ender tools produces particle effects around the player)
+
 _In the config file you can set them to not be enchanted on being crafted_
 
 ## Shears
