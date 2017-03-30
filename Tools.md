@@ -1,5 +1,10 @@
 # Tools
 
+## Glass Sword
+Ouch
+
+A sharp deadly weapon with only one use, Causes poison on whatever mob or player is hit with it. But with some major drawbacks as well...
+
 ## Bad Tools
 What do you expect, They are not very good...
 
