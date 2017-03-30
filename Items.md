@@ -6,12 +6,12 @@ A bit dusty
 Enderpulvis is a magical source of power. Enderpulvis is dropped from Enderpulvis Ore or growing Enderpulvis plants.
 There a many different versions that the dust can be turned into.
 
-Ignis Infused Enderpulvis - Used to create the Ignis Infused Sword (Ender Sword)
-Terra Infused Enderpulvis - Used to create the Terra Infused Pickaxe (Ender Pickaxe)
-Aqua Infused Enderpulvis - Used to create the Aqua Infused Axe (Ender Axe)
-Air Infused Enderpulvis - Used to create the Air Infused Shovel (Ender Shovel)
-Pure Enderpulvis - More powerful than the normal Enderpulvis, It gives of radiation (Not really but it can be used as a diffrent version of uranium)!
-Enderpulvis Ingot - Ingot version of Enderpulvis that can be used as a furnace fuel, Also replaces the Pure Enderpulvis technically being an "Ingot"
+* Ignis Infused Enderpulvis - Used to create the Ignis Infused Sword (Ender Sword)
+* Terra Infused Enderpulvis - Used to create the Terra Infused Pickaxe (Ender Pickaxe)
+* Aqua Infused Enderpulvis - Used to create the Aqua Infused Axe (Ender Axe)
+* Air Infused Enderpulvis - Used to create the Air Infused Shovel (Ender Shovel)
+* Pure Enderpulvis - More powerful than the normal Enderpulvis, It gives of radiation (Not really but it can be used as a different version of uranium)!
+* Enderpulvis Ingot - Ingot version of Enderpulvis that can be used as a furnace fuel, Also replaces the Pure Enderpulvis technically being an "Ingot"
 
 ## Iron Shards
 Sharp!
