@@ -10,8 +10,7 @@ What do you expect, They are not very good...
 
 The bad tools are tools that in general are worse than the wooden tools. These were made in case some evil hardcore modpack maker wants to set the starting tools to these. 
 
-_In the config file they need to be set to true to be loaded_
-_betabuild_4 and higher automatically have this set to be true now_
+_In the config file they need to be set to true to be loaded but in betabuild_4 and higher automatically have this set to be true now_
 
 ## Obsidian Tools
 Hard as rock!
@@ -23,7 +22,7 @@ Magical and Pretty
 
 These tools are a slightly better version of the Obsidian Tools. But with a twist! When crafted they come pre-enchanted with some very handy enchants!
 
-(In betabuild_2 holding ender tools produces particle effects around the player)
+(In betabuild_2 and higher holding ender tools produces particle effects around the player)
 
 _In the config file you can set them to not be enchanted on being crafted_
 
