@@ -11,6 +11,7 @@ What do you expect, They are not very good...
 The bad tools are tools that in general are worse than the wooden tools. These were made in case some evil hardcore modpack maker wants to set the starting tools to these. 
 
 _In the config file they need to be set to true to be loaded_
+_betabuild_4 and higher automatically have this set to be true now_
 
 ## Obsidian Tools
 Hard as rock!
