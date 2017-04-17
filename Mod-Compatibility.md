@@ -13,3 +13,4 @@ _Can be disabled in config_
 
 * Enderpulvis Ingots when put into a reactor show in the rods as pink, So if you like the color pink start using Enderpulvis!
 * Boron Blocks can be used in the reactors interior
+![Reactor with Enderpulvis Fuel and Boron Blocks](http://i.imgur.com/GBczwKx.png)
