@@ -23,7 +23,7 @@ Silica Rich sand and Magnesium Rich Sand can be found where you would find sand 
 Silica Rich sand can be cooked into 4 pieces of glass.
 Magnesium Rich sand can be cooked into Iron Shards.
 
-## Blaze powder
+## Blaze powder Sand
 Fiery!
 
 Blaze powder sand is crafted with Blaze Powder and is just a decoration block...
