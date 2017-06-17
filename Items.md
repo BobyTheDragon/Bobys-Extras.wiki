@@ -10,7 +10,7 @@ There a many different versions that the dust can be turned into.
 * Terra Infused Enderpulvis - Used to create the Terra Infused Pickaxe (Ender Pickaxe)
 * Aqua Infused Enderpulvis - Used to create the Aqua Infused Axe (Ender Axe)
 * Air Infused Enderpulvis - Used to create the Air Infused Shovel (Ender Shovel)
-* Pure Enderpulvis - More powerful than the normal Enderpulvis, It gives of radiation (Not really but it can be used as a different version of uranium)!
+* Pure Enderpulvis - More powerful than the normal Enderpulvis. Used as a crafting item.
 * Enderpulvis Ingot - Ingot version of Enderpulvis that can be used as a furnace fuel, Also replaces the Pure Enderpulvis technically being an "Ingot"
 
 ![](http://i.imgur.com/rbbxN0X.png)
